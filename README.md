@@ -1,14 +1,23 @@
+# Abdurazzoqov Amirjon
 
-# 🚀 Ship It! 
+## Contact information
+- Email: abdurazzoqovamir1@gmail.com
+- GitHub: [abdurazzoqovamir1-ship-it](https://github.com/abdurazzoqovamir1-ship-it)
 
-This project was created as part of the JavaScript Front-End course. 
+## About Me
+I am a 3rd-year student at Ajou University in Tashkent, majoring in Electrical and Computer Engineering.  
+I am passionate about web development and currently learning Git, GitHub, HTML, CSS, and JavaScript.  
+My goal is to become a professional frontend developer.
 
-## 📂 Project Structure
-- index.html – Main HTML file
-- style.css – Project styling
-- script.js – JavaScript functionality
+## Skills
+- HTML, CSS (basic)
+- JavaScript (basic)
+- Git, GitHub
+- English, Russian, Uzbek
 
-## ⚙️ Installation
-1. Clone the repository:  
-   `bash
-   git clone https://github.com/abdurazzoqovamir1-ship-it
+## Code Example
+`javascript
+function greet(name) {
+  return `Hello, ${name}!`;
+}
+console.log(greet("RS School"));
